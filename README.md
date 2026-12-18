@@ -7,7 +7,7 @@
    ```bash
    npm install
    ```
-3. Add your articles to the `dist/articles/` directory
+3. Add your articles to the `articles/` directory
 4. Build the site:
    ```bash
    rake build
