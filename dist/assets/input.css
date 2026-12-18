@@ -7,6 +7,12 @@
   --font-sans: ui-sans-serif, system-ui, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic", Meiryo, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 
+/* Insert a small space (1/8em) between CJK and Latin letters or digits.
+   Browsers without support simply ignore this property. */
+html {
+  text-autospace: normal;
+}
+
 /* Gradient Text Utility */
 .gradient-text {
   background: linear-gradient(to right, rgb(147, 51, 234), rgb(219, 39, 119));
@@ -223,6 +229,12 @@
   font-size: 0.875rem;
   line-height: 1.25rem;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+/* Scale inline code with the heading instead of the fixed body size */
+.article-content :is(h1, h2, h3, h4, h5, h6) code {
+  font-size: 0.875em;
+  line-height: inherit;
 }
 
 .dark .article-content code {
